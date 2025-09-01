@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新巴尔虎右旗党群服务 - 一中心两站点概况</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Tailwind 配置
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                container: {
+                    center: true,
+                },
+                extend: {},
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            :root {
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+                line-height: 1.5;
+                font-weight: 400;
+                font-synthesis: none;
+                text-rendering: optimizeLegibility;
+                -webkit-font-smoothing: antialiased;
+                -moz-osx-font-smoothing: grayscale;
+            }
+        }
+        
+        @layer utilities {
+            .rounded-12 {
+                border-radius: 12px;
+            }
+            .rounded-16 {
+                border-radius: 16px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- 页面容器 -->
+    <div id="app" class="min-h-screen">
+        <!-- 首页 -->
+        <div id="home-page" class="page active">
+            <!-- 首页头部 -->
+            <header class="bg-red-700 text-white p-4 shadow-md">
+                <div class="container mx-auto">
+                    <h1 class="text-[clamp(1.5rem,5vw,2rem)] font-bold text-center">新巴尔虎右旗党群服务</h1>
+                    <p class="text-[clamp(1.5rem,5vw,2rem)] font-bold text-center">一中心两站点概况</p>
+                </div>
+            </header>
+
+            <!-- 首页主要内容 -->
+            <main class="container mx-auto p-4">
+                <!-- 介绍部分 -->
+                <section class="bg-white rounded-16 shadow-lg p-6 mb-6 transform transition-all duration-300 hover:shadow-xl">
+                    <h2 class="text-xl font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-info-circle text-red-600 mr-2"></i>
+                        总体概况
+                    </h2>
+                    <p class="text-gray-800 text-base leading-relaxed">
+                        新巴尔虎右旗聚焦打造科学党群服务圈，结合地区实际，开展党群服务中心提质行动，本着"因地制宜、合理布局、应有尽有"的原则，对辖区各类党群服务中心及驿站（便民服务站）进行规范调整，进一步优化"一中心两站点"的布局，逐步形成"1＋7＋63+N"党群服务矩阵，即1个旗级党群服务中心、7个苏木镇党群服务中心、63个嘎查社区党群服务中心和多个党群服务驿站（便民服务站）。
+                    </p>
+                    <div class="mt-4">
+                        <img 
+                            src="https://lf-code-agent.coze.cn/obj/x-ai-cn/132596135170/attachment/wechat_2025-08-15_093905_800_20250815104636.png" 
+                            alt="党群服务中心外观" 
+                            class="w-full h-auto object-cover rounded-12 shadow-md max-w-full"
+                        />
+                    </div>
+                </section>
+
+                <!-- 服务中心网格 -->
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                        <i class="fa-solid fa-building text-red-600 mr-2"></i>
+                        党群服务中心与站点
+                    </h2>
+                    
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        党群服务中心主要以党建为引领、以人民为中心，以需求为导向，突出“政治引领、为民服务、基层治理”三大功能，是面向党员群众开展党务政策咨询、办理党内业务、传播党建理论知识、提供党内政治生活、政务事项办理、帮办代办的重要场所。党群服务中心功能全、辐射广，党群服务站点便捷高效、贴近需求。两者互为补充，共同构建基层党群服务网络，主要区别在于服务层级和功能侧重。
+                    </p>
+                    
+                    <hr class="my-4 border-gray-200" />
+
+                    <div class="grid grid-cols-1 gap-4">
+                        <!-- 苏木镇党群服务中心卡片 -->
+                        <div 
+                            class="bg-white rounded-16 shadow-lg overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer"
+                            onclick="showPage('sumu-town-service-center-page')"
+                        >
+                            <div class="h-40 overflow-hidden">
+                                <img 
+                                    src="https://lf-code-agent.coze.cn/obj/x-ai-cn/132596135170/attachment/图片1_20250815105358.png" 
+                                    alt="苏木镇党群服务中心" 
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                                />
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-gray-800 mb-2">1 苏木镇党群服务中心</h3>
+                                <p class="text-gray-600 text-sm mb-3">
+                                    位于苏木镇所在地，建设规模不低于500平米，由专职人员管理，面向苏木镇牧（居）民提供综合服务。
+                                </p>
+                                <div class="bg-red-50 text-right p-2 rounded-12 mt-2">
+                                    <span class="text-red-700 text-sm font-medium flex items-center justify-end">
+                                        点击查看详情 <i class="fa-solid fa-arrow-right ml-1"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 嘎查社区党群服务中心卡片 -->
+                        <div 
+                            class="bg-white rounded-16 shadow-lg overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer"
+                            onclick="showPage('gaqa-community-service-center-page')"
+                        >
+                            <div class="h-[420px] overflow-hidden">
+                                <img 
+                                    src="https://lf-code-agent.coze.cn/obj/x-ai-cn/132596135170/attachment/wechat_2025-08-15_105134_269_20250815110140.png" 
+                                    alt="嘎查社区党群服务中心" 
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                                />
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-gray-800 mb-2">2 嘎查社区党群服务中心</h3>
+                                <p class="text-gray-600 text-sm mb-3">
+                                    位于嘎查社区所在地，以盘活闲置资源为主，由嘎查社区"两委"管理，服务嘎查社区及周边牧（居）民。
+                                </p>
+                                <div class="bg-red-50 text-right p-2 rounded-12 mt-2">
+                                    <span class="text-red-700 text-sm font-medium flex items-center justify-end">
+                                        点击查看详情 <i class="fa-solid fa-arrow-right ml-1"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 党群服务站点卡片 -->
+                        <div 
+                            class="bg-white rounded-16 shadow-lg overflow-hidden transform transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer"
+                            onclick="showPage('service-stations-page')"
+                        >
+                            <div class="h-40 overflow-hidden">
+                                <img 
+                                    src="https://lf-code-agent.coze.cn/obj/x-ai-cn/132596135170/attachment/677b1eae3c8b5d76ced4fc43e52bdc49_20250815110645.jpg" 
+                                    alt="党群服务站点" 
+                                    class="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                                />
+                            </div>
+                            <div class="p-4">
+                                <h3 class="text-lg font-bold text-gray-800 mb-2">3 党群服务站点</h3>
+                                <p class="text-gray-600 text-sm mb-3">
+                                    包括依托旗所在地建立的党群服务驿站、依托苏木镇建立的便民服务站和依托北疆红色堡垒户建立的便民服务站。
+                                </p>
+                                <div class="bg-red-50 text-right p-2 rounded-12 mt-2">
+                                    <span class="text-red-700 text-sm font-medium flex items-center justify-end">
+                                        点击查看详情 <i class="fa-solid fa-arrow-right ml-1"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- 页脚 -->
+            <footer class="bg-gray-800 text-white py-4">
+                <div class="container mx-auto px-4 text-center text-sm">
+                    <p>新巴尔虎右旗党群服务中心 © <span id="current-year"></span></p>
+                    <p class="mt-1 text-gray-400">版权所有</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- 苏木镇党群服务中心页面 -->
+        <div id="sumu-town-service-center-page" class="page hidden">
+            <!-- 页面头部 -->
+            <header class="bg-red-700 text-white p-4 shadow-md fixed top-0 left-0 right-0 z-10">
+                <div class="container mx-auto flex items-center justify-between">
+                    <div onclick="showPage('home-page')" class="text-white hover:text-red-100 cursor-pointer">
+                        <i class="fa-solid fa-arrow-left text-xl"></i>
+                    </div>
+                    <h1 class="text-[clamp(1.2rem,4vw,1.5rem)] font-bold text-center flex-1">
+                        苏木镇党群服务中心
+                    </h1>
+                    <div class="w-8"></div>
+                </div>
+            </header>
+            
+            <main class="container mx-auto p-4 pt-20">
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        1 基本概况
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p class="mb-3">苏木镇党群服务中心位于苏木镇所在地，是区域党建核心阵地，整合党建、政务和社会服务等各种资源，具有综合统筹协调作用。</p>
+                        <ul class="list-disc pl-5 space-y-1 mb-3">
+                            <li>建设规模：不低于500平米</li>
+                            <li>管理方式：专职人员</li>
+                            <li>服务群体：苏木镇牧（居）民</li>
+                        </ul>
+                        <p>作为区域党建核心阵地，苏木镇党群服务中心体现综合性更强，在项目功能化上可以提供更多的服务。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        2 功能定位
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p>由苏木镇党委主导建设和管理，承担政治引领、教育培训、便民服务、文化活动、矛盾调解等综合功能。相比较嘎查社区党群服务中心和党群服务驿站，体现综合性更强，在项目功能化上可以提供更多的服务。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        3 服务内容
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p class="mb-3">苏木镇党群服务中心提供以下服务内容：</p>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>党建指导、党群服务、政策咨询、教育培训、志愿帮扶</li>
+                            <li>办理各类政务、民生事务、帮办代办等</li>
+                            <li>收集社情民意，解决群众实际困难</li>
+                            <li>设有党员服务、政务综合服务、咨询接待、帮办代办等窗口</li>
+                            <li>能够实现"一站式"办理</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+            
+            <!-- 页脚 -->
+            <footer class="bg-gray-800 text-white py-4 mt-8">
+                <div class="container mx-auto px-4 text-center text-sm">
+                    <p>新巴尔虎右旗党群服务中心 © <span class="current-year"></span></p>
+                    <p class="mt-1 text-gray-400">版权所有</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- 嘎查社区党群服务中心页面 -->
+        <div id="gaqa-community-service-center-page" class="page hidden">
+            <!-- 页面头部 -->
+            <header class="bg-red-700 text-white p-4 shadow-md fixed top-0 left-0 right-0 z-10">
+                <div class="container mx-auto flex items-center justify-between">
+                    <div onclick="showPage('home-page')" class="text-white hover:text-red-100 cursor-pointer">
+                        <i class="fa-solid fa-arrow-left text-xl"></i>
+                    </div>
+                    <h1 class="text-[clamp(1.2rem,4vw,1.5rem)] font-bold text-center flex-1">
+                        嘎查社区党群服务中心
+                    </h1>
+                    <div class="w-8"></div>
+                </div>
+            </header>
+            
+            <main class="container mx-auto p-4 pt-20">
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        1 基本概况
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p class="mb-3">嘎查社区党群服务中心位于嘎查社区所在地，结合边境地区实际，根据人口居住特点，在嘎查集体草场盘活闲置资产为主，为嘎查社区牧民提供开放的共享空间。</p>
+                        <ul class="list-disc pl-5 space-y-1 mb-3">
+                            <li>建设规模：以盘活闲置资源为主，一间房屋或蒙古包等</li>
+                            <li>管理方式：嘎查社区"两委"</li>
+                            <li>服务群体：嘎查社区所在地和周边居住的牧（居）民</li>
+                        </ul>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        2 功能定位
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p>由嘎查社区党组织管理，结合边境地区实际，根据人口居住特点，在嘎查集体草场盘活闲置资产为主，主要体现政治向嘎查社区牧民提供开放的共享空间。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        3 服务内容
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p class="mb-3">嘎查社区党群服务中心重点突出政治引领作用，深化生产、生活、生态"三服务"功能，结合各嘎查社区实际能够实现特色化功能（与嘎查生产、生活相结合）。</p>
+                        <p>服务内容与当地牧民生产生活紧密结合，提供针对性强的服务项目。</p>
+                    </div>
+                </section>
+            </main>
+            
+            <!-- 页脚 -->
+            <footer class="bg-gray-800 text-white py-4 mt-8">
+                <div class="container mx-auto px-4 text-center text-sm">
+                    <p>新巴尔虎右旗党群服务中心 © <span class="current-year"></span></p>
+                    <p class="mt-1 text-gray-400">版权所有</p>
+                </div>
+            </footer>
+        </div>
+
+        <!-- 党群服务站点页面 -->
+        <div id="service-stations-page" class="page hidden">
+            <!-- 页面头部 -->
+            <header class="bg-red-700 text-white p-4 shadow-md fixed top-0 left-0 right-0 z-10">
+                <div class="container mx-auto flex items-center justify-between">
+                    <div onclick="showPage('home-page')" class="text-white hover:text-red-100 cursor-pointer">
+                        <i class="fa-solid fa-arrow-left text-xl"></i>
+                    </div>
+                    <h1 class="text-[clamp(1.2rem,4vw,1.5rem)] font-bold text-center flex-1">
+                        党群服务站点
+                    </h1>
+                    <div class="w-8"></div>
+                </div>
+            </header>
+            
+            <main class="container mx-auto p-4 pt-20">
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        基本概况
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <p>党群服务站点是党群服务中心的延伸和补充，包括依托旗所在地建立的党群服务驿站、依托苏木镇党群服务中心或所在地社区党群服务中心建立的便民服务站，以及依托嘎查社区北疆红色堡垒户建立的便民服务站，共同构成了覆盖广泛的服务网络。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        1 依托旗所在地建立的党群服务驿站
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <h3 class="font-bold text-gray-800 mb-2">基本信息</h3>
+                        <ul class="list-disc pl-5 space-y-1 mb-3">
+                            <li>所处位置：旗所在地</li>
+                            <li>建设规模：联建或单独租赁房屋</li>
+                            <li>管理方式：旗所在地居住"两委"</li>
+                            <li>服务群体：旗所在地居住的本嘎查社区牧（居）民</li>
+                        </ul>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">功能定位</h3>
+                        <p class="mb-3">结合嘎查社区大部分服务对象在旗所在地居住特点，是嘎查社区党群服务中心向上（旗所在地）延伸和补充。</p>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">服务内容</h3>
+                        <p>可提供党员服务、教育培训、民政、社保、医疗、法律咨询、红色代办等与群众生活息息相关的业务，能够实现"一站式"便民服务。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        2 依托苏木镇党群服务中心或所在地社区党群服务中心建立的便民服务站
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <h3 class="font-bold text-gray-800 mb-2">基本信息</h3>
+                        <ul class="list-disc pl-5 space-y-1 mb-3">
+                            <li>所处位置：苏木镇所在地（或集中居住地）</li>
+                            <li>建设规模：多以联建为主，规模适中</li>
+                            <li>管理方式：旗所在地居住"两委"、选调生、驻村干部等</li>
+                            <li>服务群体：苏木所在地居住的本嘎查社区牧（居）民</li>
+                        </ul>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">功能定位</h3>
+                        <p class="mb-3">主要依托苏木镇党群服务中心或苏木镇所在地社区党群服务中心建立的，是嘎查社区党群服务中心向上（苏木镇所在地）延伸和补充，与社区共享服务阵地。</p>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">服务内容</h3>
+                        <p>重点提供学习教育培训，为嘎查社区党员提供"三会一课"和主题党日等党内组织的规范运行提供阵地作用，还可提供便民服务、帮办代办等业务，能够实现"一站式"便民服务。</p>
+                    </div>
+                </section>
+                
+                <section class="bg-white rounded-16 shadow-md p-5 mb-6">
+                    <h2 class="text-lg font-bold text-gray-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-chevron-right text-red-600 mr-2"></i>
+                        3 依托北疆红色堡垒户建立的便民服务站
+                    </h2>
+                    <div class="text-gray-700 leading-relaxed">
+                        <h3 class="font-bold text-gray-800 mb-2">基本信息</h3>
+                        <ul class="list-disc pl-5 space-y-1 mb-3">
+                            <li>所处位置：北疆红色堡垒户</li>
+                            <li>建设规模：规模较小，一间房屋</li>
+                            <li>管理方式：北疆红色堡垒户</li>
+                            <li>服务群体：北疆红色堡垒户辐射的牧民</li>
+                        </ul>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">功能定位</h3>
+                        <p class="mb-3">作为党员群众服务的"延伸触角"，是嘎查社区党群服务中心向下延伸和补充，辐射半径小，补充服务盲区，发挥"最后一公里"作用，侧重日常便民服务，主要提供政策咨询、帮办代办等基础便民服务，覆盖特定小范围，服务更具针对性。</p>
+                        
+                        <h3 class="font-bold text-gray-800 mb-2">服务内容</h3>
+                        <p>具有政策咨询、学习教育、帮办代办、收集意见建议等服务内容，主要辐射红色堡垒户（通常辐射一个网格）周边的牧户。</p>
+                    </div>
+                </section>
+            </main>
+            
+            <!-- 页脚 -->
+            <footer class="bg-gray-800 text-white py-4 mt-8">
+                <div class="container mx-auto px-4 text-center text-sm">
+                    <p>新巴尔虎右旗党群服务中心 © <span class="current-year"></span></p>
+                    <p class="mt-1 text-gray-400">版权所有</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        // 设置当前年份
+        document.addEventListener('DOMContentLoaded', function() {
+            const year = new Date().getFullYear();
+            document.getElementById('current-year').textContent = year;
+            document.querySelectorAll('.current-year').forEach(el => {
+                el.textContent = year;
+            });
+        });
+
+        // 页面切换功能
+        function showPage(pageId) {
+            // 隐藏所有页面
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden');
+                page.classList.remove('active');
+            });
+            
+            // 显示目标页面
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+                targetPage.classList.add('active');
+                // 滚动到顶部
+                window.scrollTo(0, 0);
+            }
+        }
+    </script>
+</body>
+</html>
